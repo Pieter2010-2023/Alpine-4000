@@ -1,0 +1,18 @@
+ALPINE 4000 — iOS/iPadOS web-app bundle
+
+INHOUD
+- index.html: kaart + 82 toppen + afvinklijst
+- manifest.webmanifest, sw.js, iconen: PWA-installatiebestanden
+
+BELANGRIJK
+De UIAA-namen en hoogtes vormen de officiële 82-toppenlijst. Routegraden in deze eerste versie zijn indicatieve normale-routegraden en moeten voor een concrete beklimming bij een actuele gids/topo worden gecontroleerd. De kaartcoördinaten zijn benaderingen; gebruik deze kaart niet voor navigatie. Kaarttegels komen van OpenStreetMap en vereisen internet. De vinkjes worden lokaal in Safari opgeslagen.
+
+INSTALLEREN OP IPHONE/IPAD
+Een PWA moet via een HTTPS-webadres worden geopend; rechtstreeks openen van index.html vanuit Bestanden installeert hem niet als app.
+1. Upload alle bestanden in deze map naar een HTTPS-host (bijv. GitHub Pages).
+2. Open de gepubliceerde HTTPS-link in Safari.
+3. Tik op Deel -> Zet op beginscherm -> Voeg toe.
+4. Start daarna Alpine 4000 vanaf je beginscherm.
+
+BACK-UP
+In de app: Info -> Exporteer voortgang. Bewaar het JSON-bestand apart.
